@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Spinner utility */
+.spinner {
+  @apply inline-block h-6 w-6 rounded-full border-2 border-gray-300 border-t-transparent animate-spin;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Modal backdrop fade */
+.backdrop-fade-enter {
+  @apply opacity-0;
+}
+.backdrop-fade-enter-active {
+  @apply opacity-100 transition-opacity duration-200 ease-out;
+}
+.backdrop-fade-exit {
+  @apply opacity-100;
+}
+.backdrop-fade-exit-active {
+  @apply opacity-0 transition-opacity duration-150 ease-in;
+}
+
